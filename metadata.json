@@ -1,0 +1,7 @@
+{
+  "name": "SmartFinance AI",
+  "description": "A modern, AI-powered personal finance tracker featuring smart categorization, voice entry, and predictive budget insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
